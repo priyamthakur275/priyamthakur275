@@ -9,7 +9,7 @@
 </p>
 
 - Mostly backend: Python and TypeScript services on PostgreSQL, with Redis for live updates and row locks where two requests can collide.
-- I like awkward cases: six people booking one slot, or an AI about to place an order nobody confirmed.
+- FolioProof, built by a team of two, was shortlisted for the prototype round of AU Small Finance Bank's AUreka 2026 hackathon.
 - I publish the misses too. Two of Twiggy Genie's 50 test chats didn't pass, and the [eval report](https://github.com/priyamthakur275/twiggy-genie/blob/main/EVAL_REPORT.md) says why.
 - Graduating in 2027. You can reach me on [LinkedIn](https://www.linkedin.com/in/priyam-thakur).
 
@@ -28,19 +28,25 @@
   <img src="assets/entry-queueflow-light.svg" width="390" alt="QueueFlow: one winner when six people book the same slot"></picture></a> <a href="https://github.com/priyamthakur275/axiom-math-tutor"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/entry-axiom-math-tutor-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/entry-axiom-math-tutor-light.svg">
-  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name"></picture></a>
+  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name"></picture></a> <a href="https://github.com/priyamthakur275/verideal-core"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-verideal-core-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-verideal-core-light.svg">
+  <img src="assets/entry-verideal-core-light.svg" width="390" alt="FolioProof: 60 of 60 values right on the reference IPO, each tied to its page"></picture></a> <a href="https://github.com/priyamthakur275/FixSathi"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-fixsathi-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-fixsathi-light.svg">
+  <img src="assets/entry-fixsathi-light.svg" width="390" alt="FixSaathi: 90.2% of 41 blind queries had the right repair record in the top 3"></picture></a>
 </p>
 
 | <sub>Project</sub> | <sub>Live demo</sub> | <sub>Core stack</sub> |
 | --- | --- | --- |
 | <sub>[ScamGuard](https://github.com/priyamthakur275/ScamGuard-AI)</sub> | <sub>[Open](https://scamguard-frontend-r6t7.onrender.com)</sub> | <sub>Python, FastAPI, Next.js, PostgreSQL, scikit-learn</sub> |
 | <sub>[Twiggy Genie](https://github.com/priyamthakur275/twiggy-genie)</sub> | <sub>[Open](https://twiggy-genie-l5l6.onrender.com)</sub> | <sub>TypeScript, Express, MCP, PostgreSQL, React</sub> |
-| <sub>[QueueFlow](https://github.com/priyamthakur275/QueueFlow)</sub> | <sub>Runs locally</sub> | <sub>Python, FastAPI, PostgreSQL, Redis, React</sub> |
+| <sub>[QueueFlow](https://github.com/priyamthakur275/QueueFlow)</sub> | <sub>[Open](https://queueflow-dvqt.onrender.com)</sub> | <sub>Python, FastAPI, PostgreSQL, Redis, React</sub> |
 | <sub>[AXIOM](https://github.com/priyamthakur275/axiom-math-tutor)</sub> | <sub>[Open](https://axiom-math-tutor.onrender.com)</sub> | <sub>Python, FastAPI, SymPy, JavaScript</sub> |
+| <sub>[FolioProof](https://github.com/priyamthakur275/verideal-core)</sub> | <sub>[Open](https://folioproof-7ums.onrender.com)</sub> | <sub>Python, FastAPI, PyMuPDF, openpyxl</sub> |
+| <sub>[FixSaathi](https://github.com/priyamthakur275/FixSathi)</sub> | <sub>Runs locally</sub> | <sub>Python, FastAPI, React, PostgreSQL, Gemini</sub> |
 
 <sub>The demos sleep when nobody is using them, so give the first load a minute.</sub>
-
-Also worth a look: [FolioProof](https://github.com/priyamthakur275/verideal-core), which ties every figure in an IPO note to the page it came from, and [FixSaathi](https://github.com/priyamthakur275/FixSathi), a repair assistant that keeps dangerous steps locked until the power is off.
 
 <p>
 <picture>
