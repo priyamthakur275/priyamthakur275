@@ -35,6 +35,24 @@
       "stack": "Python, SymPy",
       "scene": "working",
       "loop": 7.9
+    },
+    {
+      "repo": "verideal-core",
+      "name": "FolioProof",
+      "figure": "60 of 60",
+      "means": "values right on the reference IPO, each tied to its page",
+      "stack": "Python",
+      "scene": "trace",
+      "loop": 8.3
+    },
+    {
+      "repo": "FixSathi",
+      "name": "FixSaathi",
+      "figure": "90.2%",
+      "means": "of 41 blind queries had the right repair record in the top 3",
+      "stack": "Python, TypeScript",
+      "scene": "breaker",
+      "loop": 7.3
     }
   ]
 }
