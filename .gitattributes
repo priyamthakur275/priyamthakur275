@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.svg linguist-generated
+assets/data.json linguist-generated
+assets/glyphs.json linguist-generated
+assets/portrait.json linguist-generated

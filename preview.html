@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Profile preview</title>
+<style>
+body{margin:0;font:16px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:#6e7681}
+nav{position:sticky;top:0;z-index:1;display:flex;gap:8px;flex-wrap:wrap;padding:12px 24px;background:#24292f}
+nav button{font:inherit;color:#fff;background:#3d444d;border:0;border-radius:6px;padding:6px 14px;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:#1f2328}
+main{display:flex;gap:24px;padding:24px;align-items:flex-start;flex-wrap:wrap}
+article{box-sizing:border-box}
+.desktop{width:846px;padding:24px}.phone{width:390px;padding:16px}
+.dark{background:#0d1117;color:#f0f6fc;--line:#3d444d;--link:#4493f8;--row:#151b23}
+.light{background:#fff;color:#1f2328;--line:#d1d9e0;--link:#0969da;--row:#f6f8fa}
+article a{color:var(--link)}article img{max-width:100%;vertical-align:middle}
+article p,article ul,article table{margin:0 0 16px}article ul{padding-left:2em}article li+li{margin-top:.25em}
+article h2{font-size:24px;line-height:1.25;border-bottom:1px solid var(--line);padding-bottom:7px;margin:24px 0 16px}
+article table{display:block;width:max-content;max-width:100%;overflow:auto;border-collapse:collapse}
+article th,article td{border:1px solid var(--line);padding:6px 13px;text-align:left}article tr:nth-child(2n){background:var(--row)}
+sub{font-size:75%;line-height:0;position:relative;vertical-align:baseline;bottom:-.25em}
+</style>
+<nav></nav>
+<main></main>
+<template id="readme">
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" width="788" alt="Priyam Thakur, with an engraved portrait. Computer Science student at BMS College of Engineering, Bengaluru, class of 2027. Stack: Python, FastAPI, PostgreSQL, TypeScript, React, Next.js.">
+</picture>
+</p>
+<ul>
+<li>Most of what I build has a language model somewhere in it. Most of my time goes into the code that catches it when it's wrong.</li>
+<li>I like awkward cases: six people booking one slot, or an AI about to place an order nobody confirmed.</li>
+<li>I publish the misses too. Two of Twiggy Genie's 50 test chats didn't pass, and the <a href="https://github.com/priyamthakur275/twiggy-genie/blob/main/EVAL_REPORT.md">eval report</a> says why.</li>
+<li>Graduating in 2027. You can reach me on <a href="https://www.linkedin.com/in/priyam-thakur">LinkedIn</a>.</li>
+</ul>
+<h2>Results</h2>
+<p>
+<a href="https://github.com/priyamthakur275/ScamGuard-AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-scamguard-ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-scamguard-ai-light.svg">
+  <img src="assets/entry-scamguard-ai-light.svg" width="390" alt="ScamGuard: 97.5% F1 on 1,874 real messages, with the test campaigns kept out of training">
+</picture></a> <a href="https://github.com/priyamthakur275/twiggy-genie"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-twiggy-genie-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-twiggy-genie-light.svg">
+  <img src="assets/entry-twiggy-genie-light.svg" width="390" alt="Twiggy Genie: 48 of 50 test chats passed on the live site on 24 December, no safety rule broken">
+</picture></a> <a href="https://github.com/priyamthakur275/QueueFlow"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-queueflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-queueflow-light.svg">
+  <img src="assets/entry-queueflow-light.svg" width="390" alt="QueueFlow: one winner when six people book the same slot">
+</picture></a> <a href="https://github.com/priyamthakur275/axiom-math-tutor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-axiom-math-tutor-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-axiom-math-tutor-light.svg">
+  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name">
+</picture></a>
+</p>
+<table>
+<thead>
+<tr>
+<th><sub>Project</sub></th>
+<th><sub>Live demo</sub></th>
+<th><sub>Core stack</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><sub><a href="https://github.com/priyamthakur275/ScamGuard-AI">ScamGuard</a></sub></td>
+<td><sub><a href="https://scamguard-frontend-r6t7.onrender.com">Open</a></sub></td>
+<td><sub>Python, FastAPI, Next.js, PostgreSQL, scikit-learn</sub></td>
+</tr>
+<tr>
+<td><sub><a href="https://github.com/priyamthakur275/twiggy-genie">Twiggy Genie</a></sub></td>
+<td><sub><a href="https://twiggy-genie-l5l6.onrender.com">Open</a></sub></td>
+<td><sub>TypeScript, Express, MCP, PostgreSQL, React</sub></td>
+</tr>
+<tr>
+<td><sub><a href="https://github.com/priyamthakur275/QueueFlow">QueueFlow</a></sub></td>
+<td><sub><a href="https://queueflow-dvqt.onrender.com">Open</a></sub></td>
+<td><sub>Python, FastAPI, PostgreSQL, Redis, React</sub></td>
+</tr>
+<tr>
+<td><sub><a href="https://github.com/priyamthakur275/axiom-math-tutor">AXIOM</a></sub></td>
+<td><sub><a href="https://axiom-math-tutor.onrender.com">Open</a></sub></td>
+<td><sub>Python, FastAPI, SymPy, JavaScript</sub></td>
+</tr>
+</tbody>
+</table>
+<p><sub>The demos sleep when nobody is using them, so give the first load a minute.</sub></p>
+<p>Also worth a look: <a href="https://github.com/priyamthakur275/verideal-core">FolioProof</a>, which ties every figure in an IPO note to the page it came from, and <a href="https://github.com/priyamthakur275/FixSathi">FixSaathi</a>, a repair assistant that keeps dangerous steps locked until the power is off.</p>
+<h2>What it's made of</h2>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-languages-light.svg">
+  <img src="assets/radar-languages-light.svg" width="390" alt="Radar chart of languages by size of code">
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-areas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-areas-light.svg">
+  <img src="assets/radar-areas-light.svg" width="390" alt="Radar chart of areas by number of repos">
+</picture>
+</p>
+<h2>The past year</h2>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/calendar-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/calendar-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-light.svg">
+  <img src="assets/calendar-light.svg" width="788" alt="Contributions over the past year, drawn as a block calendar">
+</picture>
+</p>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="dist/snake-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="dist/snake-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="dist/snake-light.svg">
+  <img src="dist/snake-light.svg" width="788" alt="A snake working through the contribution calendar">
+</picture>
+</p>
+<p><sub>The charts, calendar and dates are redrawn on a schedule from GitHub's own data by the code in <a href="scripts">scripts</a>.</sub></p>
+</template>
+<script>
+// Renders README.md the way GitHub would in each theme and width, by choosing the same <source> a browser would.
+const views = [["Dark, desktop", "dark", "desktop"], ["Light, desktop", "light", "desktop"], ["Dark, phone", "dark", "phone"], ["Light, phone", "light", "phone"]];
+const main = document.querySelector("main"), nav = document.querySelector("nav");
+for (const [label, theme, size] of views) {
+  const page = document.createElement("article");
+  page.className = theme + " " + size;
+  page.append(document.getElementById("readme").content.cloneNode(true));
+  for (const picture of page.querySelectorAll("picture")) {
+    const match = [...picture.querySelectorAll("source")].find(s =>
+      s.media.includes(theme) && (size === "phone" || !s.media.includes("max-width")));
+    const img = picture.querySelector("img");
+    if (match) img.src = match.getAttribute("srcset");
+    picture.replaceWith(img);
+  }
+  main.append(page);
+}
+const show = pick => {
+  [...main.children].forEach((page, i) => page.hidden = pick !== null && pick !== i);
+  [...nav.children].forEach((b, i) => b.setAttribute("aria-pressed", String(i === (pick === null ? 0 : pick + 1))));
+};
+[["All", null], ...views.map((v, i) => [v[0], i])].forEach(([label, pick]) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = () => show(pick);
+  nav.append(b);
+});
+show(null);
+</script>
+</html>
