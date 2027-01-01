@@ -44,7 +44,7 @@
 | <sub>[QueueFlow](https://github.com/priyamthakur275/QueueFlow)</sub> | <sub>[Open](https://queueflow-dvqt.onrender.com)</sub> | <sub>Python, FastAPI, PostgreSQL, Redis, React</sub> |
 | <sub>[AXIOM](https://github.com/priyamthakur275/axiom-math-tutor)</sub> | <sub>[Open](https://axiom-math-tutor.onrender.com)</sub> | <sub>Python, FastAPI, SymPy, JavaScript</sub> |
 | <sub>[FolioProof](https://github.com/priyamthakur275/verideal-core)</sub> | <sub>[Open](https://folioproof-7ums.onrender.com)</sub> | <sub>Python, FastAPI, PyMuPDF, openpyxl</sub> |
-| <sub>[FixSaathi](https://github.com/priyamthakur275/FixSathi)</sub> | <sub>Runs locally</sub> | <sub>Python, FastAPI, React, PostgreSQL, Gemini</sub> |
+| <sub>[FixSaathi](https://github.com/priyamthakur275/FixSathi)</sub> | <sub>[Open](https://priyamthakur275.github.io/FixSathi/)</sub> | <sub>Python, FastAPI, React, PostgreSQL, Gemini</sub> |
 
 <sub>The demos sleep when nobody is using them, so give the first load a minute.</sub>
 
