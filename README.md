@@ -1,65 +1,85 @@
-<img src="assets/banner.svg" width="100%" alt="Priyam Thakur. The AI understands the words. The code decides what is allowed.">
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" width="788" alt="Priyam Thakur, with an engraved portrait. Computer Science student at BMS College of Engineering, Bengaluru, class of 2027. Stack: Python, FastAPI, PostgreSQL, TypeScript, React, Next.js.">
+</picture>
+</p>
 
-I'm a final-year Computer Science student at BMS College of Engineering, Bengaluru, graduating in 2027. I build full-stack products around language models, and I care most about what happens when the model is wrong: safety rules live in server code, answers cite their sources, and results are measured before I claim them.
+- Most of what I build has a language model somewhere in it. Most of my time goes into the code that catches it when it's wrong.
+- I like awkward cases: six people booking one slot, or an AI about to place an order nobody confirmed.
+- I publish the misses too. Two of Twiggy Genie's 50 test chats didn't pass, and the [eval report](https://github.com/priyamthakur275/twiggy-genie/blob/main/EVAL_REPORT.md) says why.
+- Graduating in 2027. You can reach me on [LinkedIn](https://www.linkedin.com/in/priyam-thakur).
 
-[LinkedIn](https://www.linkedin.com/in/priyam-thakur)
+## Results
 
-## Selected work
+<p>
+<a href="https://github.com/priyamthakur275/ScamGuard-AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-scamguard-ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-scamguard-ai-light.svg">
+  <img src="assets/entry-scamguard-ai-light.svg" width="390" alt="ScamGuard: 97.5% F1 on 1,874 real messages, with the test campaigns kept out of training">
+</picture></a> <a href="https://github.com/priyamthakur275/twiggy-genie"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-twiggy-genie-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-twiggy-genie-light.svg">
+  <img src="assets/entry-twiggy-genie-light.svg" width="390" alt="Twiggy Genie: 48 of 50 test chats passed on the live site on 24 December, no safety rule broken">
+</picture></a> <a href="https://github.com/priyamthakur275/QueueFlow"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-queueflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-queueflow-light.svg">
+  <img src="assets/entry-queueflow-light.svg" width="390" alt="QueueFlow: one winner when six people book the same slot">
+</picture></a> <a href="https://github.com/priyamthakur275/axiom-math-tutor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/entry-axiom-math-tutor-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/entry-axiom-math-tutor-light.svg">
+  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name">
+</picture></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/twiggy-genie"><img src="assets/twiggy-genie.svg" width="100%" alt="A covered dish and a speech bubble with a tick"></a>
-<h3><a href="https://github.com/priyamthakur275/twiggy-genie">Twiggy Genie</a></h3>
-<p>Order food from any AI assistant through eight MCP tools. Diet, listed allergens, budget and opening hours are enforced by the server, not left to the model. Built for India AI Open 2026.</p>
-<p><a href="https://twiggy-genie-l5l6.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/twiggy-genie">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/ScamGuard-AI"><img src="assets/scamguard.svg" width="100%" alt="Chat messages with one suspicious phrase under a magnifying glass"></a>
-<h3><a href="https://github.com/priyamthakur275/ScamGuard-AI">ScamGuard</a></h3>
-<p>Checks a message, link or screenshot for scams and shows the phrases behind the verdict. 97.5% F1 on 1,874 real Indian messages from scam campaigns it had never seen.</p>
-<p><a href="https://scamguard-frontend-r6t7.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/ScamGuard-AI">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/FixSathi"><img src="assets/fixsathi.svg" width="100%" alt="A washing machine with its door locked and its plug pulled out"></a>
-<h3><a href="https://github.com/priyamthakur275/FixSathi">FixSaathi</a></h3>
-<p>A repair copilot for appliance technicians in English, Hindi and Kannada. Steps that need the power off stay locked on the server until isolation is recorded. Built with team Tensor Trailblazers.</p>
-<p><a href="https://github.com/priyamthakur275/FixSathi">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/axiom-math-tutor"><img src="assets/axiom.svg" width="100%" alt="A notebook page of working with one line circled"></a>
-<h3><a href="https://github.com/priyamthakur275/axiom-math-tutor">AXIOM</a></h3>
-<p>A Class 10 maths tutor that circles the first wrong line in a student's working and helps them repair it. SymPy judges every step; the model only reads the handwriting.</p>
-<p><a href="https://axiom-math-tutor.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/axiom-math-tutor">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/QueueFlow"><img src="assets/queueflow.svg" width="100%" alt="A queue token with people waiting ahead"></a>
-<h3><a href="https://github.com/priyamthakur275/QueueFlow">QueueFlow</a></h3>
-<p>Live queues and bookings for hospitals, shops and hotels. The assistant cites its sources and books only after you confirm. When six people try for one slot, exactly one gets it.</p>
-<p><a href="https://queueflow-dvqt.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/QueueFlow">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/priyamthakur275/company-story"><img src="assets/company-story.svg" width="100%" alt="A bar chart of yearly figures with one missing year left as a marked gap"></a>
-<h3><a href="https://github.com/priyamthakur275/company-story">A company's story</a></h3>
-<p>Turns a company's raw filings into a one-minute read. Wrong units, duplicates and missing years are shown openly instead of being smoothed over.</p>
-<p><a href="https://company-story.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/company-story">Code</a></p>
-</td>
-</tr>
-</table>
+| <sub>Project</sub> | <sub>Live demo</sub> | <sub>Core stack</sub> |
+| --- | --- | --- |
+| <sub>[ScamGuard](https://github.com/priyamthakur275/ScamGuard-AI)</sub> | <sub>[Open](https://scamguard-frontend-r6t7.onrender.com)</sub> | <sub>Python, FastAPI, Next.js, PostgreSQL, scikit-learn</sub> |
+| <sub>[Twiggy Genie](https://github.com/priyamthakur275/twiggy-genie)</sub> | <sub>[Open](https://twiggy-genie-l5l6.onrender.com)</sub> | <sub>TypeScript, Express, MCP, PostgreSQL, React</sub> |
+| <sub>[QueueFlow](https://github.com/priyamthakur275/QueueFlow)</sub> | <sub>Runs locally</sub> | <sub>Python, FastAPI, PostgreSQL, Redis, React</sub> |
+| <sub>[AXIOM](https://github.com/priyamthakur275/axiom-math-tutor)</sub> | <sub>[Open](https://axiom-math-tutor.onrender.com)</sub> | <sub>Python, FastAPI, SymPy, JavaScript</sub> |
 
-**Also:** [FolioProof](https://github.com/priyamthakur275/verideal-core), IPO analysis with every figure tied to its source page, and [VisionGuard AI](https://github.com/priyamthakur275/visionguard-ai), face recognition that runs in the browser, on desktop and on a robot.
+<sub>The demos sleep when nobody is using them, so give the first load a minute.</sub>
 
-## Tools I use
+Also worth a look: [FolioProof](https://github.com/priyamthakur275/verideal-core), which ties every figure in an IPO note to the page it came from, and [FixSaathi](https://github.com/priyamthakur275/FixSathi), a repair assistant that keeps dangerous steps locked until the power is off.
 
-| Area | Tools |
-|---|---|
-| AI | Gemini, MCP, RAG with pgvector, scikit-learn, PyTorch, ONNX Runtime |
-| Backend | Python, FastAPI, TypeScript, Express, PostgreSQL, Redis, WebSockets |
-| Frontend | React, Next.js, Vite |
-| Shipping | Docker, GitHub Actions, pytest, Vitest, Playwright |
+## What it's made of
 
-<sub>Demos run on free hosting, so the first visit can take up to a minute to wake up.</sub>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-languages-light.svg">
+  <img src="assets/radar-languages-light.svg" width="390" alt="Radar chart of languages by size of code">
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-areas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-areas-light.svg">
+  <img src="assets/radar-areas-light.svg" width="390" alt="Radar chart of areas by number of repos">
+</picture>
+</p>
+
+## The past year
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/calendar-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/calendar-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-light.svg">
+  <img src="assets/calendar-light.svg" width="788" alt="Contributions over the past year, drawn as a block calendar">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyamthakur275/priyamthakur275/output/snake-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyamthakur275/priyamthakur275/output/snake-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyamthakur275/priyamthakur275/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyamthakur275/priyamthakur275/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/priyamthakur275/priyamthakur275/output/snake-light.svg" width="788" alt="A snake working through the contribution calendar">
+</picture>
+</p>
+
+<sub>The charts, calendar and dates are redrawn on a schedule from GitHub's own data by the code in <a href="scripts">scripts</a>.</sub>
