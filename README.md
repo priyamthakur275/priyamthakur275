@@ -19,20 +19,16 @@
 <a href="https://github.com/priyamthakur275/ScamGuard-AI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/entry-scamguard-ai-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/entry-scamguard-ai-light.svg">
-  <img src="assets/entry-scamguard-ai-light.svg" width="390" alt="ScamGuard: 97.5% F1 on 1,874 real messages, with the test campaigns kept out of training">
-</picture></a> <a href="https://github.com/priyamthakur275/twiggy-genie"><picture>
+  <img src="assets/entry-scamguard-ai-light.svg" width="390" alt="ScamGuard: 97.5% F1 on 1,874 real messages, with the test campaigns kept out of training"></picture></a> <a href="https://github.com/priyamthakur275/twiggy-genie"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/entry-twiggy-genie-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/entry-twiggy-genie-light.svg">
-  <img src="assets/entry-twiggy-genie-light.svg" width="390" alt="Twiggy Genie: 48 of 50 test chats passed on the live site on 24 December, no safety rule broken">
-</picture></a> <a href="https://github.com/priyamthakur275/QueueFlow"><picture>
+  <img src="assets/entry-twiggy-genie-light.svg" width="390" alt="Twiggy Genie: 48 of 50 test chats passed on the live site on 24 December, no safety rule broken"></picture></a> <a href="https://github.com/priyamthakur275/QueueFlow"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/entry-queueflow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/entry-queueflow-light.svg">
-  <img src="assets/entry-queueflow-light.svg" width="390" alt="QueueFlow: one winner when six people book the same slot">
-</picture></a> <a href="https://github.com/priyamthakur275/axiom-math-tutor"><picture>
+  <img src="assets/entry-queueflow-light.svg" width="390" alt="QueueFlow: one winner when six people book the same slot"></picture></a> <a href="https://github.com/priyamthakur275/axiom-math-tutor"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/entry-axiom-math-tutor-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/entry-axiom-math-tutor-light.svg">
-  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name">
-</picture></a>
+  <img src="assets/entry-axiom-math-tutor-light.svg" width="390" alt="AXIOM: 18 kinds of maths mistake it can name"></picture></a>
 </p>
 
 | <sub>Project</sub> | <sub>Live demo</sub> | <sub>Core stack</sub> |
