@@ -4,6 +4,7 @@
   {
    "name": "axiom-math-tutor",
    "pushed": "2026-12-04",
+   "pushed_at": "2026-12-04T05:58:47Z",
    "lang": "Python",
    "languages": {
     "Python": 295314,
@@ -15,6 +16,7 @@
   {
    "name": "BatPaper_Concrete_AAT",
    "pushed": "2026-11-05",
+   "pushed_at": "2026-11-05T10:01:47Z",
    "lang": "Python",
    "languages": {
     "Python": 14150
@@ -23,6 +25,7 @@
   {
    "name": "company-story",
    "pushed": "2026-12-31",
+   "pushed_at": "2026-12-31T12:32:09Z",
    "lang": "TypeScript",
    "languages": {
     "TypeScript": 175227,
@@ -33,6 +36,7 @@
   {
    "name": "FixSaathi-Hybrid",
    "pushed": "2026-11-29",
+   "pushed_at": "2026-11-29T05:33:50Z",
    "lang": "TypeScript",
    "languages": {
     "TypeScript": 550506,
@@ -48,6 +52,7 @@
   {
    "name": "FixSathi",
    "pushed": "2026-11-29",
+   "pushed_at": "2026-11-29T13:27:24Z",
    "lang": "Python",
    "languages": {
     "Python": 780348,
@@ -62,7 +67,8 @@
   },
   {
    "name": "Kairon-AI",
-   "pushed": "2026-09-27",
+   "pushed": "2026-09-28",
+   "pushed_at": "2026-09-27T19:40:22Z",
    "lang": "TypeScript",
    "languages": {
     "TypeScript": 140188,
@@ -72,6 +78,7 @@
   {
    "name": "mlops-rolling-signal-task",
    "pushed": "2026-07-07",
+   "pushed_at": "2026-07-07T09:16:38Z",
    "lang": "Python",
    "languages": {
     "Python": 6692,
@@ -81,6 +88,7 @@
   {
    "name": "NutriSense-AI-SaaS",
    "pushed": "2026-10-28",
+   "pushed_at": "2026-10-28T15:04:38Z",
    "lang": "Python",
    "languages": {
     "Python": 709399,
@@ -97,6 +105,7 @@
   {
    "name": "OS-1BM23CS252",
    "pushed": "2027-01-01",
+   "pushed_at": "2027-01-01T06:55:23Z",
    "lang": "C",
    "languages": {
     "C": 24310
@@ -105,6 +114,7 @@
   {
    "name": "OS_Programs_PriyamThakur",
    "pushed": "2027-01-01",
+   "pushed_at": "2027-01-01T06:55:19Z",
    "lang": "C",
    "languages": {
     "C": 38940
@@ -113,6 +123,7 @@
   {
    "name": "QueueFlow",
    "pushed": "2027-01-01",
+   "pushed_at": "2027-01-01T07:08:08Z",
    "lang": "Python",
    "languages": {
     "Python": 464497,
@@ -129,6 +140,7 @@
   {
    "name": "ScamGuard-AI",
    "pushed": "2026-12-27",
+   "pushed_at": "2026-12-27T09:23:46Z",
    "lang": "Python",
    "languages": {
     "Python": 1220582,
@@ -146,6 +158,7 @@
   {
    "name": "shell-inventory-management-system",
    "pushed": "2026-10-13",
+   "pushed_at": "2026-10-13T05:18:40Z",
    "lang": "Shell",
    "languages": {
     "Shell": 24492
@@ -154,6 +167,7 @@
   {
    "name": "trading-bot-testnet",
    "pushed": "2026-07-02",
+   "pushed_at": "2026-07-02T05:21:52Z",
    "lang": "Python",
    "languages": {
     "Python": 14163
@@ -162,6 +176,7 @@
   {
    "name": "twiggy-genie",
    "pushed": "2026-12-27",
+   "pushed_at": "2026-12-27T16:39:33Z",
    "lang": "TypeScript",
    "languages": {
     "TypeScript": 1048369,
@@ -174,6 +189,7 @@
   {
    "name": "verideal-core",
    "pushed": "2026-12-20",
+   "pushed_at": "2026-12-20T16:47:31Z",
    "lang": "Python",
    "languages": {
     "Python": 801293,
@@ -184,6 +200,7 @@
   {
    "name": "visionguard-ai",
    "pushed": "2026-10-27",
+   "pushed_at": "2026-10-27T13:37:08Z",
    "lang": "Python",
    "languages": {
     "Python": 189555,
@@ -1674,7 +1691,7 @@
   ],
   [
    "2027-01-01",
-   28
+   33
   ]
  ]
 }
