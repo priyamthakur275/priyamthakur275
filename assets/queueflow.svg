@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="A queue token with people waiting ahead">
+<title>A queue token with people waiting ahead</title>
+<clipPath id="k"><rect width="640" height="280" rx="16"/></clipPath>
+<g clip-path="url(#k)">
+<rect x="0" y="0" width="640" height="280" rx="0" fill="#E2583E"/>
+<g transform="translate(-34 0)"><g transform="rotate(-5 250 140)"><rect x="112" y="64" width="276" height="152" rx="16" fill="#F6EDDD"/><circle cx="290" cy="64" r="13" fill="#E2583E"/><circle cx="290" cy="216" r="13" fill="#E2583E"/><path d="M290 88V194" fill="none" stroke="#E2583E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/><rect x="138" y="92" width="96" height="14" rx="7" fill="#15233B"/><rect x="138" y="120" width="122" height="10" rx="5" fill="#CDBFA6"/><rect x="138" y="140" width="84" height="10" rx="5" fill="#CDBFA6"/><rect x="138" y="172" width="64" height="20" rx="10" fill="#2E7D78"/><text x="339" y="160" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-weight="700" font-size="52" fill="#15233B">14</text></g><circle cx="440" cy="122" r="15" fill="#F3B3A4"/><path d="M419 178a21 24 0 0 1 42 0z" fill="#F3B3A4"/><circle cx="492" cy="122" r="15" fill="#F3B3A4"/><path d="M471 178a21 24 0 0 1 42 0z" fill="#F3B3A4"/><circle cx="544" cy="122" r="15" fill="#F3B3A4"/><path d="M523 178a21 24 0 0 1 42 0z" fill="#F3B3A4"/><circle cx="596" cy="122" r="15" fill="#F2A93B"/><path d="M575 178a21 24 0 0 1 42 0z" fill="#F2A93B"/></g>
+</g>
+</svg>
