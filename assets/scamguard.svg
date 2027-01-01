@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" aria-label="Chat messages with one suspicious phrase under a magnifying glass">
+<title>Chat messages with one suspicious phrase under a magnifying glass</title>
+<clipPath id="k"><rect width="640" height="280" rx="16"/></clipPath>
+<g clip-path="url(#k)">
+<rect x="0" y="0" width="640" height="280" rx="0" fill="#F6EDDD"/>
+<rect x="96" y="40" width="232" height="46" rx="16" fill="#DCCFB8"/><rect x="96" y="102" width="360" height="76" rx="18" fill="#15233B"/><rect x="120" y="122" width="104" height="12" rx="6" fill="#7F90AE"/><rect x="234" y="122" width="120" height="12" rx="6" fill="#E2583E"/><rect x="120" y="146" width="76" height="12" rx="6" fill="#E2583E"/><rect x="206" y="146" width="150" height="12" rx="6" fill="#7F90AE"/><rect x="96" y="194" width="180" height="46" rx="16" fill="#DCCFB8"/><circle cx="430" cy="146" r="64" fill="#F2A93B" fill-opacity=".28"/><circle cx="430" cy="146" r="64" fill="none" stroke="#15233B" stroke-width="12"/><path d="M478 194l52 50" fill="none" stroke="#15233B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M430 116v36" fill="none" stroke="#E2583E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="430" cy="176" r="7" fill="#E2583E"/>
+</g>
+</svg>
