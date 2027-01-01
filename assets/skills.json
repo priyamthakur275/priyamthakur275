@@ -1,0 +1,80 @@
+{
+  "languages": {
+    "title": "Languages, by size of code",
+    "limit": 6,
+    "curve": 0.4,
+    "exclude": [
+      "HTML",
+      "CSS",
+      "Shell",
+      "Makefile",
+      "Dockerfile",
+      "Batchfile",
+      "Procfile",
+      "Mako",
+      "PLpgSQL",
+      "TeX",
+      "Jupyter Notebook"
+    ]
+  },
+  "areas": {
+    "title": "What the repos are about",
+    "axes": [
+      {
+        "label": "Web apps",
+        "repos": [
+          "company-story",
+          "QueueFlow",
+          "ScamGuard-AI",
+          "twiggy-genie",
+          "FixSathi",
+          "FixSaathi-Hybrid",
+          "NutriSense-AI-SaaS",
+          "Kairon-AI",
+          "axiom-math-tutor"
+        ]
+      },
+      {
+        "label": "Agents, RAG",
+        "repos": [
+          "twiggy-genie",
+          "FixSathi",
+          "FixSaathi-Hybrid",
+          "QueueFlow"
+        ]
+      },
+      {
+        "label": "Finance",
+        "repos": [
+          "verideal-core",
+          "company-story",
+          "mlops-rolling-signal-task",
+          "trading-bot-testnet"
+        ]
+      },
+      {
+        "label": "Systems in C, Bash",
+        "repos": [
+          "OS-1BM23CS252",
+          "OS_Programs_PriyamThakur",
+          "shell-inventory-management-system"
+        ]
+      },
+      {
+        "label": "Applied ML",
+        "repos": [
+          "ScamGuard-AI",
+          "BatPaper_Concrete_AAT",
+          "visionguard-ai"
+        ]
+      },
+      {
+        "label": "Vision",
+        "repos": [
+          "visionguard-ai",
+          "NutriSense-AI-SaaS"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "accent": "#E0561B",
+  "dark": {
+    "page": "#0d1117",
+    "card": "#161b22",
+    "line": "#30363d",
+    "empty": "#2a313a",
+    "text": "#e6edf3",
+    "muted": "#9aa4af"
+  },
+  "light": {
+    "page": "#ffffff",
+    "card": "#f6f8fa",
+    "line": "#d0d7de",
+    "empty": "#dfe4ea",
+    "text": "#1f2328",
+    "muted": "#59636e"
+  }
+}

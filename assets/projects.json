@@ -1,0 +1,67 @@
+{
+  "projects": [
+    {
+      "repo": "ScamGuard-AI",
+      "name": "ScamGuard",
+      "figure": "97.5%",
+      "means": "F1 on 1,874 real messages, with the test campaigns kept out of training",
+      "stack": "Python, TypeScript",
+      "gauge": {
+        "kind": "scale",
+        "scale": [
+          90,
+          100
+        ],
+        "ticks": [
+          90,
+          92,
+          94,
+          96,
+          98,
+          100
+        ],
+        "value": 97.5,
+        "range": [
+          96.8,
+          98.0
+        ]
+      }
+    },
+    {
+      "repo": "twiggy-genie",
+      "name": "Twiggy Genie",
+      "figure": "48 of 50",
+      "means": "test chats passed on the live site on 24 Dec, no safety rule broken",
+      "stack": "TypeScript, MCP",
+      "gauge": {
+        "kind": "cells",
+        "value": 48,
+        "of": 50
+      }
+    },
+    {
+      "repo": "QueueFlow",
+      "name": "QueueFlow",
+      "figure": "1 of 6",
+      "means": "wins when six people book the same slot at the same moment",
+      "stack": "Python, TypeScript",
+      "gauge": {
+        "kind": "cells",
+        "value": 1,
+        "of": 6
+      }
+    },
+    {
+      "repo": "axiom-math-tutor",
+      "name": "AXIOM",
+      "figure": "18",
+      "means": "kinds of maths mistake it can name, each one found by algebra and not by the model",
+      "stack": "Python, SymPy",
+      "gauge": {
+        "kind": "cells",
+        "value": 18,
+        "of": 18
+      }
+    }
+  ]
+}
