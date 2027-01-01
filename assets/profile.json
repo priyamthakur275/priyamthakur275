@@ -2,17 +2,7 @@
   "name": "Priyam Thakur",
   "statement": "I build products on top of language models, and the checks that hold when the model is wrong.",
   "facts": [
-    [
-      "Studying",
-      "Computer Science, BMS College of Engineering, class of 2027"
-    ],
-    [
-      "Stack",
-      "Python, FastAPI, PostgreSQL, TypeScript, React, Next.js"
-    ],
-    [
-      "Based in",
-      "Bengaluru, India"
-    ]
+    "Computer Science, BMS College of Engineering, class of 2027. Bengaluru.",
+    "Python, FastAPI, PostgreSQL, TypeScript, React, Next.js"
   ]
 }

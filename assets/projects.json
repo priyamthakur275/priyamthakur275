@@ -6,26 +6,8 @@
       "figure": "97.5%",
       "means": "F1 on 1,874 real messages, with the test campaigns kept out of training",
       "stack": "Python, TypeScript",
-      "gauge": {
-        "kind": "scale",
-        "scale": [
-          90,
-          100
-        ],
-        "ticks": [
-          90,
-          92,
-          94,
-          96,
-          98,
-          100
-        ],
-        "value": 97.5,
-        "range": [
-          96.8,
-          98.0
-        ]
-      }
+      "scene": "xray",
+      "loop": 8.7
     },
     {
       "repo": "twiggy-genie",
@@ -33,11 +15,8 @@
       "figure": "48 of 50",
       "means": "test chats passed on the live site on 24 Dec, no safety rule broken",
       "stack": "TypeScript, MCP",
-      "gauge": {
-        "kind": "cells",
-        "value": 48,
-        "of": 50
-      }
+      "scene": "gate",
+      "loop": 9.6
     },
     {
       "repo": "QueueFlow",
@@ -45,11 +24,8 @@
       "figure": "1 of 6",
       "means": "wins when six people book the same slot at the same moment",
       "stack": "Python, TypeScript",
-      "gauge": {
-        "kind": "cells",
-        "value": 1,
-        "of": 6
-      }
+      "scene": "race",
+      "loop": 6.8
     },
     {
       "repo": "axiom-math-tutor",
@@ -57,11 +33,8 @@
       "figure": "18",
       "means": "kinds of maths mistake it can name, each one found by algebra and not by the model",
       "stack": "Python, SymPy",
-      "gauge": {
-        "kind": "cells",
-        "value": 18,
-        "of": 18
-      }
+      "scene": "working",
+      "loop": 7.9
     }
   ]
 }

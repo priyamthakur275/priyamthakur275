@@ -6,14 +6,20 @@
     "line": "#30363d",
     "empty": "#2a313a",
     "text": "#e6edf3",
-    "muted": "#9aa4af"
+    "muted": "#9aa4af",
+    "faint": 0.42,
+    "left": 0.74,
+    "right": 0.55
   },
   "light": {
     "page": "#ffffff",
     "card": "#f6f8fa",
-    "line": "#d0d7de",
-    "empty": "#dfe4ea",
+    "line": "#bcc5cf",
+    "empty": "#d8dee4",
     "text": "#1f2328",
-    "muted": "#59636e"
+    "muted": "#3d444d",
+    "faint": 0.66,
+    "left": 0.87,
+    "right": 0.72
   }
 }
