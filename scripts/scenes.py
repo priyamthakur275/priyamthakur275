@@ -174,4 +174,61 @@ def working(s, c, loop):
     st.close()
 
 
-SCENES = {"xray": xray, "gate": gate, "race": race, "working": working}
+def trace(s, c, loop):
+    """FolioProof ties each number to the page it came from, and refuses one it cannot place."""
+    st = Stage(s, loop)
+    s.rect(24, 20, 124, 158, c["page"], c["line"], rx=3)
+    for i, w in enumerate((92, 84, 96, 0, 88, 94, 70, 92, 60)):
+        if w:
+            s.line(38, 40 + i * 15, 38 + w, 40 + i * 15, c["empty"], 5)
+    st.wipe(8, 5, 34)
+    s.rect(34, 74, 104, 22, ACCENT, rx=2, extra=' fill-opacity=".26"')
+    st.close()
+    s.text(40, 90, "Price", 13, c["text"])
+    s.text(132, 90, "700.00", 13, c["text"], anchor="end")
+    st.draw("M140 85C172 85 168 62 200 62", 72, 14, 8)
+    x, w = 204, 164
+    s.text(x, 38, "IC note", 18, c["text"], "head")
+    s.rect(x, 48, w, 42, c["page"], c["line"], rx=4)
+    s.text(x + 12, 74, "700.00", 17, c["text"])
+    st.step(22)
+    s.rect(x, 48, w, 42, "none", ACCENT, 2, 4)
+    s.text(x + w - 12, 74, "source found", 13, c["muted"], anchor="end")
+    st.close()
+    s.rect(x, 102, w, 42, c["page"], c["line"], rx=4)
+    s.text(x + 12, 128, "42%", 17, c["text"])
+    st.draw(f"M{x + 8} 123h42", 42, 42, 4, 2.5, c["muted"])
+    st.step(46)
+    s.text(x + w - 12, 128, "no source", 13, c["muted"], anchor="end")
+    s.text(x, 168, "Draft rejected", 15, c["text"])
+    st.close()
+
+
+def breaker(s, c, loop):
+    """FixSaathi hides the risky steps until the technician has confirmed the power is off."""
+    st = Stage(s, loop)
+    s.rect(26, 24, 76, 150, c["page"], c["line"], rx=6)
+    s.rect(48, 48, 32, 84, c["empty"], rx=4)
+    st.open(st.keys("0%,12%{transform:translateY(-38px)}17%,97%{transform:none}100%{transform:translateY(-38px)}"))
+    s.rect(44, 90, 40, 38, c["text"], rx=4)
+    st.close()
+    s.text(64, 158, "MCB", 13, c["muted"], anchor="middle")
+    for i, line in enumerate(["Power off at the MCB", "Checked with my tester"]):
+        y = 48 + i * 34
+        s.rect(126, y - 14, 18, 18, c["page"], c["muted"], 1.5, 3)
+        s.text(154, y, line, 15, c["text"])
+        st.draw(f"M130 {y - 5}l4 4.5l8 -9", 19, 18 + i * 10, 3)
+    y = 118
+    s.rect(126, y, 242, 52, c["page"], c["muted"], 1.5, 5)
+    st.open(st.keys("0%,36%{opacity:1}38%,97%{opacity:0}100%{opacity:1}") + ' opacity="0"')
+    s.add(f'<path d="M147 {y + 24}v-5a6 6 0 0 1 12 0v5" fill="none" stroke="{c["muted"]}" stroke-width="2.5"/>')
+    s.rect(143, y + 23, 20, 15, c["muted"], rx=2)
+    s.text(176, y + 32, "Next step is hidden", 15, c["muted"])
+    st.close()
+    st.step(37)
+    s.rect(125, y - 1, 244, 54, ACCENT, rx=5)
+    s.text(247, y + 33, "Next step unlocked", 20, "#ffffff", "head", "middle", .3)
+    st.close()
+
+
+SCENES = {"xray": xray, "gate": gate, "race": race, "working": working, "trace": trace, "breaker": breaker}
