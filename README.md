@@ -8,7 +8,7 @@
 </picture>
 </p>
 
-- Most of what I build has a language model somewhere in it. Most of my time goes into the code that catches it when it's wrong.
+- Mostly backend: Python and TypeScript services on PostgreSQL, with Redis for live updates and row locks where two requests can collide.
 - I like awkward cases: six people booking one slot, or an AI about to place an order nobody confirmed.
 - I publish the misses too. Two of Twiggy Genie's 50 test chats didn't pass, and the [eval report](https://github.com/priyamthakur275/twiggy-genie/blob/main/EVAL_REPORT.md) says why.
 - Graduating in 2027. You can reach me on [LinkedIn](https://www.linkedin.com/in/priyam-thakur).
@@ -41,6 +41,16 @@
 <sub>The demos sleep when nobody is using them, so give the first load a minute.</sub>
 
 Also worth a look: [FolioProof](https://github.com/priyamthakur275/verideal-core), which ties every figure in an IPO note to the page it came from, and [FixSaathi](https://github.com/priyamthakur275/FixSathi), a repair assistant that keeps dangerous steps locked until the power is off.
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/telemetry-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/telemetry-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
+  <img src="assets/telemetry-light.svg" width="788" alt="Contributions, longest streak, busiest day, public project repos and main languages over the past year">
+</picture>
+</p>
 
 ## What it's made of
 
