@@ -201,7 +201,7 @@ def header(theme, narrow):
         s.add(f'<g class="b b{b}"><path d="{thin}" stroke="{c["line"]}" stroke-width=".8"/>'
               f'<path d="{face}" transform="scale(.05)" fill="{c["text"]}"/>'
               f'<path d="{name}" clip-path="url(#name)" stroke="{c["text"]}" stroke-width="{num(step * .8)}"/></g>')
-    s.css += "@keyframes b{from{opacity:0}}.b{animation:b .5s ease-out backwards}" + "".join(f".b{b}{{animation-delay:{b * .07:.2f}s}}" for b in range(bands))
+    s.css += "@keyframes b{from{opacity:.35}}.b{animation:b .5s ease-out backwards}" + "".join(f".b{b}{{animation-delay:{b * .07:.2f}s}}" for b in range(bands))
     s.css += f"@keyframes pen{{0%{{opacity:1;transform:none}}92%{{opacity:1}}100%{{opacity:0;transform:translateY({num(floor)}px)}}}}.pen{{animation:pen 1.7s linear}}"
     s.add(f'<path class="pen" opacity="0" d="M0 1H{w}" stroke="{ACCENT}" stroke-width="2.5"/>')
     for i, line in enumerate(said):
