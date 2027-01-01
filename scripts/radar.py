@@ -38,7 +38,7 @@ def areas(data, cfg):
 
 
 def radar(theme, title, rows):
-    w, h, cx, cy, r = 390, 346, 195, 196, 92
+    w, h, cx, cy, r = 390, 318, 195, 172, 92
     s = Svg(w, h, title + ": " + ", ".join(f"{a} {b}" for a, _, b in rows), theme)
     c, n = s.c, len(rows)
     s.text(0, 22, title, 21, c["text"], "head")
@@ -48,7 +48,10 @@ def radar(theme, title, rows):
         s.add(f'<polygon points="{poly([ring] * n)}" fill="none" stroke="{c["line"]}"/>')
     for i in range(n):
         s.line(cx, cy, *at(i, 1), c["line"])
-    s.add(f'<polygon points="{poly([k for _, k, _ in rows])}" fill="{ACCENT}" fill-opacity=".22" stroke="{ACCENT}" stroke-width="2.5" stroke-linejoin="round"/>')
+    s.add(f'<polygon points="{poly([k for _, k, _ in rows])}" fill="{ACCENT}" fill-opacity=".12" stroke="{ACCENT}" stroke-width="2.5" stroke-linejoin="round"/>')
+    s.add(f'<clipPath id="shape"><polygon points="{poly([k for _, k, _ in rows])}"/></clipPath>')
+    ruled = "".join(f"M{cx - r} {num(cy - r + k * 3.7)}h{2 * r}" for k in range(int(2 * r / 3.7) + 1))
+    s.add(f'<path d="{ruled}" clip-path="url(#shape)" stroke="{ACCENT}" stroke-width="1.7"/>')
     for i, (name, k, value) in enumerate(rows):
         x, y = at(i, k)
         s.add(f'<circle cx="{num(x)}" cy="{num(y)}" r="3.6" fill="{ACCENT}"/>')
