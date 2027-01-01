@@ -1,6 +1,6 @@
 name: radar
 
-# Redraws the header date, project cards and both radar charts once a day.
+# Redraws the header, project cards, telemetry and both radar charts once a day.
 on:
   schedule:
     - cron: "30 3 * * *"  # UTC
@@ -31,7 +31,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # used if METRICS_TOKEN has expired
         run: |
           python3 scripts/cards.py --fetch "$user"
-          python3 scripts/cards.py --header --projects
+          python3 scripts/cards.py --header --projects --telemetry
           python3 scripts/radar.py
       - name: Commit if anything changed
         run: |
