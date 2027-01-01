@@ -24,8 +24,8 @@
   },
   {
    "name": "company-story",
-   "pushed": "2026-12-31",
-   "pushed_at": "2026-12-31T12:32:09Z",
+   "pushed": "2027-01-01",
+   "pushed_at": "2027-01-01T12:10:02Z",
    "lang": "TypeScript",
    "languages": {
     "TypeScript": 175227,
@@ -1691,7 +1691,7 @@
   ],
   [
    "2027-01-01",
-   33
+   42
   ]
  ]
 }
