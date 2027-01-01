@@ -9,7 +9,7 @@
 </p>
 
 - Mostly backend: Python and TypeScript services on PostgreSQL, with Redis for live updates and row locks where two requests can collide.
-- FolioProof, built by a team of two, was shortlisted for the prototype round of AU Small Finance Bank's AUreka 2026 hackathon.
+- FolioProof, built by a team of two, reached the live demo round of AU Small Finance Bank's AUreka 2026 hackathon.
 - I publish the misses too. Two of Twiggy Genie's 50 test chats didn't pass, and the [eval report](https://github.com/priyamthakur275/twiggy-genie/blob/main/EVAL_REPORT.md) says why.
 - Graduating in 2027. You can reach me on [LinkedIn](https://www.linkedin.com/in/priyam-thakur).
 
