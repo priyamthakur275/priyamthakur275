@@ -11,7 +11,7 @@ I'm a final-year Computer Science student at BMS College of Engineering, Bengalu
 <td width="50%" valign="top">
 <a href="https://github.com/priyamthakur275/twiggy-genie"><img src="assets/twiggy-genie.svg" width="100%" alt="A covered dish and a speech bubble with a tick"></a>
 <h3><a href="https://github.com/priyamthakur275/twiggy-genie">Twiggy Genie</a></h3>
-<p>Order food from any AI assistant through eight MCP tools. Diet, allergies, budget and confirmation are enforced by the server, never left to the model. Built for India AI Open 2026.</p>
+<p>Order food from any AI assistant through eight MCP tools. Diet, listed allergens, budget and opening hours are enforced by the server, not left to the model. Built for India AI Open 2026.</p>
 <p><a href="https://twiggy-genie-l5l6.onrender.com">Live demo</a> · <a href="https://github.com/priyamthakur275/twiggy-genie">Code</a></p>
 </td>
 <td width="50%" valign="top">
