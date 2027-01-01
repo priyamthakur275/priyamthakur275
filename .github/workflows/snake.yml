@@ -1,0 +1,44 @@
+name: snake
+
+# Redraws the snake every 12 hours and publishes it to the output branch, away from main.
+on:
+  schedule:
+    - cron: "41 */12 * * *"  # UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  user: priyamthakur275
+  config_timezone: Asia/Kolkata
+
+concurrency:
+  group: output
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}  # the latest commit, even if this run had to wait
+      - name: Draw
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # used if METRICS_TOKEN has expired
+        run: |
+          python3 scripts/cards.py --fetch "$user"
+          python3 scripts/cards.py --snake
+      - name: Publish to the output branch if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # One commit with no parent, replaced each time, so no history builds up.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/output-index"
+          git --work-tree=dist add --all --force .
+          tree=$(git write-tree)
+          git fetch --depth 1 origin output 2>/dev/null && [ "$(git rev-parse FETCH_HEAD^{tree})" = "$tree" ] && exit 0
+          git push --force origin "$(git commit-tree "$tree" -m "Redraw snake")":refs/heads/output

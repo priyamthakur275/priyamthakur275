@@ -1,0 +1,43 @@
+name: metrics
+
+# Redraws the contribution calendar every 6 hours.
+on:
+  schedule:
+    - cron: "17 */6 * * *"  # UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  user: priyamthakur275
+  config_timezone: Asia/Kolkata
+
+concurrency:
+  group: main
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}  # the latest commit, even if this run had to wait
+      - name: Draw
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # used if METRICS_TOKEN has expired
+        run: |
+          python3 scripts/cards.py --fetch "$user"
+          python3 scripts/cards.py --calendar
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Redraw calendar"
+          git pull --rebase
+          git push
